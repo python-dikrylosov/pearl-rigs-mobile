@@ -1,0 +1,10 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+bin/
+.buildozer/
+build/
+dist/
+*.apk
+*.aab
